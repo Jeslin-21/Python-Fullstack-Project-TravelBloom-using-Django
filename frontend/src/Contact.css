@@ -1,0 +1,540 @@
+
+
+
+.cont-about {
+    min-height: 800px;
+    height: auto;
+    width: 100%;
+    padding: 100px 30px 50px;
+    background-image:
+        linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)),
+        url('https://static.vecteezy.com/system/resources/previews/025/871/534/non_2x/travel-destination-background-and-template-design-with-travel-destinations-and-famous-landmarks-and-attractions-for-tourism-let-s-go-travel-illustration-vector.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+
+.cont-about > h1 {
+    font-size: 50px;
+    font-family: cursive;
+    color: rgb(254, 254, 162);
+    position:relative;
+    top:-50px;
+
+}
+
+
+.cont-about > p {
+    font-weight: bold;
+    font-size: 20px;
+    color: rgb(248, 240, 227);
+    font-family: Georgia, Times, serif;
+    margin: 0 0 35px;
+}
+
+
+.cont-details {
+    width: 800px;
+    max-width: 100%;
+    min-height: 450px;
+    height: auto;
+    background-color: white;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 10px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+
+.details {
+    height: 113px;
+    width: 300px;
+    position: relative;
+    background-color: gainsboro;
+    box-sizing: border-box;
+    z-index: 1;
+    border-bottom: 1px solid rgb(175, 172, 172);
+    margin-bottom: 0;
+    flex-shrink: 0;
+}
+
+.details h3 {
+    display: flex;
+    position: relative;
+    bottom: 50px;
+    margin-left: 80px;
+    color: rgb(9, 105, 9);
+}
+
+.details h4 {
+    display: flex;
+    color: rgb(3, 15, 3);
+    position: relative;
+    left: 75px;
+    top: -15px;
+    font-size: 15px;
+}
+
+.details h5 {
+    display: flex;
+    color: rgb(3, 15, 3);
+    position: relative;
+    left: 75px;
+    top: -68px;
+    font-size: 17px;
+    font-family: Times, serif;
+}
+
+
+
+.details .icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    position: relative;
+    top: 35px;
+    left: 10px;
+}
+
+.details .contact-svg {
+    width: 28px;
+    height: 28px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    top:30px;
+}
+
+
+
+.location {
+    background-color: rgb(255, 184, 222);
+    color: rgb(224, 42, 139);
+}
+
+
+
+.phone {
+    background-color: rgb(255, 214, 139);
+    color: rgb(167, 116, 21);
+}
+
+
+.email {
+    background-color: rgb(164, 253, 204);
+    color: rgb(27, 92, 56);
+}
+
+.social {
+    background-color: rgb(191, 166, 241);
+    color: rgb(61, 40, 100);
+}
+
+
+.social-icons {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    position: relative;
+    top: -30px;
+    left: 55px;
+    gap: 12px;
+    font-size: 25px;
+}
+
+.social-icons svg {
+    width: 22px;
+    height: 22px;
+    margin: 0;
+    padding: 0;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.social-icons svg:hover {
+    transform: scale(1.2);
+}
+
+
+
+.facebook-svg {
+    fill: blue;
+}
+
+
+
+.instagram-svg {
+    fill: none;
+    stroke: deeppink;
+    stroke-width: 2;
+}
+
+.instagram-dot {
+    fill: deeppink;
+    stroke: none;
+}
+
+/* YouTube */
+
+.youtube-svg {
+    fill: red;
+}
+
+.youtube-play {
+    fill: white;
+}
+
+
+.linkedin-svg {
+    fill: blue;
+}
+
+
+
+#contact-form {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    width: 450px;
+    max-width: calc(100% - 320px);
+    position: absolute;
+    top: 20px;
+    left: 330px;
+    gap: 5px;
+}
+
+/* Form Groups */
+
+.form-group {
+    height: 70px;
+    width: 100%;
+}
+
+/* Form Heading */
+
+.form-group h1 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 30px;
+    text-shadow: none;
+    font-weight: 700;
+    color: green;
+    position: relative;
+    top: 10px;
+}
+
+/* Labels */
+
+.form-group label {
+    position: static;
+    display: block;
+    text-align: left;
+    font-weight: 500;
+    font-family: Arial;
+    color: rgb(29, 8, 48);
+    margin-bottom: 5px;
+}
+
+/* Input Box */
+
+.contactinput-box {
+    display: flex;
+    position: static;
+    width: 100%;
+}
+
+.contactinput-box input,
+.contactinput-box select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 6px;
+    border-radius: 5px;
+    border: 1px solid lightgray;
+    outline: none;
+}
+
+.contactinput-box input:focus,
+.contactinput-box select:focus {
+    border-color: rgb(150, 98, 199);
+}
+
+
+
+.textarea-box {
+    display: flex;
+    position: static;
+    width: 100%;
+    padding: 0;
+    margin-top: 5px;
+    box-sizing: border-box;
+}
+
+.textarea-box textarea {
+    width: 100%;
+    height: 75px;
+    padding: 8px;
+    box-sizing: border-box;
+    border-radius: 5px;
+    border: 1px solid lightgray;
+    resize: vertical;
+    outline: none;
+}
+
+.textarea-box textarea:focus {
+    border-color: rgb(150, 98, 199);
+}
+
+
+
+#send-btn {
+    width: 100%;
+    background-color: rgb(150, 98, 199);
+    color: white;
+    padding: 8px;
+    position: static;
+    border: 2px solid rgb(156, 96, 212);
+    font-weight: 500;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 10px;
+    cursor: pointer;
+  
+}
+
+#send-btn:hover {
+    background-color: rgb(72, 29, 112);
+    border: 2px solid rgb(72, 29, 112);
+}
+
+/* =================================
+   RESPONSIVE CONTACT PAGE
+================================= */
+
+/* Laptop screens */
+@media screen and (min-width: 769px) and (max-width: 1440px) {
+
+    .cont-about {
+        width: 100%;
+        padding: 80px 20px 40px;
+        min-height: 800px;
+    }
+
+    .cont-details {
+        width: 800px;
+        max-width: 95%;
+    }
+
+    .details {
+        width: 300px;
+    }
+
+    #contact-form {
+        width: calc(100% - 350px);
+        max-width: none;
+        left: 330px;
+        top: 20px;
+    }
+}
+
+
+/* Smaller laptop screens */
+@media screen and (min-width: 769px) and (max-width: 1024px) {
+
+    .cont-about > h1 {
+        font-size: 42px;
+    }
+
+    .cont-details {
+        width: 95%;
+    }
+
+    .details {
+        width: 270px;
+    }
+
+    #contact-form {
+        left: 290px;
+        width: calc(100% - 310px);
+    }
+
+    .details h3 {
+        margin-left: 70px;
+        font-size: 18px;
+    }
+
+    .details h4,
+    .details h5 {
+        left: 65px;
+        font-size: 14px;
+    }
+
+    .social-icons {
+        left: 50px;
+    }
+}
+
+
+/* Tablet screens */
+@media screen and (max-width: 768px) {
+
+    .cont-about {
+        min-height: auto;
+        padding: 70px 20px 40px;
+    }
+
+    .cont-about > h1 {
+        font-size: 38px;
+        top: -20px;
+    }
+
+    .cont-about > p {
+        font-size: 17px;
+        margin-bottom: 25px;
+    }
+
+    .cont-details {
+        width: 100%;
+        max-width: 550px;
+        min-height: auto;
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .details {
+        width: 100%;
+        height: 110px;
+    }
+
+    #contact-form {
+        position: relative;
+        top: auto;
+        left: auto;
+        width: 100%;
+        max-width: 100%;
+        margin-top: 10px;
+    }
+
+    .form-group {
+        height: 70px;
+    }
+
+    .form-group h1 {
+        font-size: 26px;
+    }
+
+    .textarea-box textarea {
+        height: 90px;
+    }
+}
+
+
+/* Mobile screens */
+@media screen and (max-width: 480px) {
+
+    .cont-about {
+        padding: 60px 12px 30px;
+    }
+
+    .cont-about > h1 {
+        font-size: 30px;
+        top: -15px;
+    }
+
+    .cont-about > p {
+        font-size: 15px;
+        margin-bottom: 20px;
+    }
+
+    .cont-details {
+        width: 100%;
+        padding: 10px;
+        border-radius: 8px;
+    }
+
+    .details {
+        width: 100%;
+        height: 105px;
+    }
+
+    .details .icon {
+        width: 42px;
+        height: 42px;
+        left: 5px;
+    }
+
+    .details h3 {
+        margin-left: 60px;
+        font-size: 17px;
+        bottom: 45px;
+    }
+
+    .details h4 {
+        left: 60px;
+        top: -12px;
+        font-size: 13px;
+    }
+
+    .details h5 {
+        left: 60px;
+        top: -60px;
+        font-size: 14px;
+    }
+
+    .social-icons {
+        left: 55px;
+        top: -25px;
+        gap: 10px;
+        font-size: 20px;
+    }
+
+    .social-icons svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    #contact-form {
+        width: 100%;
+        max-width: 100%;
+        position: relative;
+        left: auto;
+        top: auto;
+    }
+
+    .form-group h1 {
+        font-size: 23px;
+    }
+
+    .form-group label {
+        font-size: 14px;
+    }
+
+    .contactinput-box input,
+    .contactinput-box select {
+        font-size: 14px;
+    }
+
+    .textarea-box textarea {
+        height: 85px;
+        font-size: 14px;
+    }
+
+    #send-btn {
+        font-size: 15px;
+    }
+}
+
+

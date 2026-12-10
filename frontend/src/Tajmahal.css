@@ -1,0 +1,831 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+
+}
+
+.hero{
+    height: 240px;
+    width: 100%;
+    background-image:linear-gradient(rgba(0, 0,  0, 0.1),rgba(0, 0, 0, 0.1)),
+     url("https://www.thoughtco.com/thmb/1g2-jnNGFo6SMikINMmHOmKsBMI=/3865x2576/filters:fill(auto,1)/sunrise-at-taj-mahal--agra--uttar-pradash--india-583682538-5b91840bc9e77c0050bdc67b.jpg");
+    background-size: 100% 400px;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    object-fit: cover;
+    overflow: hidden;
+
+}
+
+.hero h1{
+    color: rgb(255, 253, 254);
+    font-size: 70px;
+    font-weight: 500;
+    font-family: Georgia, serif;
+    font-style: italic;
+    display: flex;
+    position: relative;
+    right: 60px;
+    margin-bottom: 350px;
+    margin-right: 100px;
+    text-shadow: 0px 8px 14px black;
+   
+
+}
+.hero h3{
+    color:white;
+    display: flex;
+    position: relative;
+    right: 490px;
+    top:30px;
+    font-size: 50px;
+    font-family: georgia,serif;
+    font-style: oblique;
+      text-shadow: 0px 8px 14px black;
+}
+.destination-taj{
+    display: flex;
+    background-color: rgb(199, 13, 143);
+    padding: 10px 10px;
+    position: relative;
+    right: 1100px;
+    white-space: nowrap;
+    margin-top: 170px;
+    border-radius: 3px;
+    color: white;
+    font-size: 16px;
+}
+.destination-taj:hover{
+    background-color: rgb(141, 9, 90);
+}
+
+.about h2{
+    display: flex;
+    position: absolute;
+    top: 310px;
+    color: black;
+    right: 1000px;
+    font-family:'Arial Narrow Bold', sans-serif;
+    text-shadow: none;
+    font-size: 30px;
+}
+
+.about {
+    display: flex;
+    height:150px;
+    width:400px;
+    background-color: rgb(255, 223, 228);
+    color: black;
+    margin-top: 60px;
+    margin-left: 60px;
+    /* border: 3px solid rgb(255, 127, 217); */
+    box-shadow: 5px 5px 5px rgb(255, 127, 217);
+    padding: 12px 3px;
+    border-radius: 2px;
+    font-weight: 400;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 20px;
+
+}
+
+.tajicon svg {
+    display:flex;
+   position:absolute;
+   top:7px;
+   right:235px;
+   color:rgb(245, 104, 202);
+
+
+}
+.info-section{
+      display: flex;
+      flex-direction:wrap;
+      height:160px;
+      width:170px;
+      border:5px solid rgb(122, 117, 117);
+      align-items: center;
+      justify-content: center;
+      border-radius: 5px;
+      background-color: rgb(255, 235, 238);
+      box-shadow: 3px 5px 8px;
+      padding-bottom: 10px;
+      padding-right: 10px;
+     
+
+}
+.info h5{
+    display: inline-block;
+    position: absolute;
+    font-size: 25px;
+    font-family: Arial, sans-serif;
+    bottom: 175px;
+    right: 500px;
+    font-weight: 700;
+}
+.info{
+    display:flex;
+    position:absolute;
+    bottom:50px;
+    left:530px;
+    column-gap: 25px;
+}
+.info-section h4{
+
+    font-size:18px ;
+    color: black;
+    font-weight: 600;
+    position: relative;
+    left: 50px;
+
+}
+.info p{
+
+    padding-top:90px;
+    position:relative;
+    font-size: 16px;
+    font-weight: 400;
+    color: black; 
+    justify-content: center;
+    right:25px;
+    top:13px;
+
+}
+.info-section svg{
+    /* border-radius: 50%; */
+    color:rgb(206, 19, 134);
+    /* background-color: rgb(255, 190, 230); */
+    font-size: 35px;
+    margin-left: 10px;
+    margin-bottom: 10px;
+    
+}
+.container-taj{
+    display:flex;
+    position: absolute;
+    top:600px;
+    gap: 20px;
+    margin-bottom:500px;
+    margin-left: 60px;
+   
+}
+
+
+.container-taj h2{
+    display: flex;
+    margin-top: -320px;
+    margin-left: -70px;
+   color: black;
+   text-shadow: none;
+   font-size: 35px;
+   font-family:  'Times New Roman', Times, serif;
+    
+}
+.taj-images{
+     height:250px;
+    width:300px; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    background-color: rgb(255, 205, 214);
+    border-radius: 3px;
+    object-fit: cover;
+    box-shadow: 3px 4px 7px black;
+    
+
+
+}
+.taj-images img{
+    height:200px;
+    width:85%;
+    margin-top: 20px;
+    object-fit: cover;
+    display: block;
+    align-items: center;
+    justify-content: center;
+  
+
+}
+ .taj-images h3{
+    color:black;
+    width: 100%;
+    display: block;
+    font-size: 23px;
+    font-weight: 500;
+     align-items: center;
+     justify-content: center;
+     position: relative;
+     left:80px;
+    margin: 0;
+   white-space: nowrap;
+  
+}
+
+.hotel-cards{
+    display:flex;
+    margin-top: 500px;
+    column-gap: 40px;
+    width: 1300px;
+    height: 390px;
+    position: relative;
+    right: 100px;
+}
+.hotel-cards h4{
+    color:black;
+    font-size: 35px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 600;
+    position: relative;
+    bottom: 130px;
+    white-space: nowrap;
+    left: 120px;
+
+}
+
+
+.hotel{
+   display: block;
+   width: 550px;
+   position: relative;
+   left: -400px;
+   align-items: center;
+   justify-content: center;
+   column-gap: 20px;
+   background-color: rgb(233, 248, 253);
+   padding: 10px 50px;
+   bottom: 60px;
+   border-radius: 5px;
+   box-shadow: 4px 4px 6px rgb(117, 195, 226);
+
+}
+.hotel img{
+    height:150px;
+    width:600px;
+   
+   
+}
+.hotel h5{
+    color:rgb(72, 44, 177);
+    font-size: 20px;
+    font-weight: 500;
+    white-space: nowrap;
+
+}
+
+.hotel h6{
+    color:rgb(6, 8, 112);
+    font-size: 18px;
+    font-weight: bold;
+}
+.hotel h3{
+    color:black;
+    font-size: 19px;
+}
+.food-card{
+    display: flex;
+    column-gap: 30px;
+  
+   
+}
+.food-card h3{
+    display: flex;
+    white-space: nowrap;
+    font-weight: 500;
+    font-size: 32px;
+  margin-left: 50px;
+  margin-top: -20px;
+}
+
+  .food-details h4{
+      font-size: 18px;
+      margin-top: -40px;
+      display: flex;
+      white-space: nowrap;
+      color: black;
+      position: relative;
+      bottom: -270px;
+      
+      
+  } 
+  .food-details{
+    position: relative;
+    right: 540px;
+    margin-top: 50px;
+    /* column-gap: 20px; */
+  }
+  .food-details img{
+    height:150px;
+    min-width: 100px;
+    margin-right:50px ; 
+    /* margin-top: 70px; */
+    margin-bottom: 50px;
+     margin-bottom:-270px;
+  
+    
+  }
+   
+.book-now{
+    height:200px;
+    width:220px;
+    border-radius: 3px ;
+    margin-left: 1120px;
+    align-items: center;
+    justify-content: center;
+  position: relative;
+ top:-10px;
+ box-shadow: 3px 4px 8px rgb(58, 147, 199);
+ padding:5px 5px;
+ color: black;
+ 
+  
+}
+.Book-now{
+    color:white;
+    background-color: rgb(250, 158, 158);
+    padding:10px 20px;
+    margin-left: 33px;
+    margin-top: 17px;
+    font-size: 20px;
+    font-weight: 400;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 4px;
+}
+.Book-now:hover{
+    background-color: rgb(238, 69, 69);
+    transition: 0.4s;
+    border-radius: 4px;
+}
+.book-now h3{
+    margin-top: 10px;
+    margin-left: 20px;
+    font-size: 23px;
+}
+
+
+
+
+
+
+
+
+
+
+/* ==================================
+   TAJ MAHAL RESPONSIVE CSS
+================================== */
+
+/* Laptop */
+@media screen and (max-width: 1200px) {
+
+    .hero {
+        width: 100%;
+        background-size: cover;
+        background-position: center;
+    }
+
+    .hero h1 {
+        font-size: 55px;
+    }
+
+    .hero h3 {
+        font-size: 40px;
+    }
+
+    .destination-taj {
+        right: auto;
+        margin-left: 20px;
+    }
+
+    .about h2 {
+        position: relative;
+        top: auto;
+        right: auto;
+        margin: 30px 0 0 40px;
+    }
+
+    .about {
+        margin: 20px 0 30px 40px;
+        max-width: 400px;
+    }
+
+    .info {
+        position: relative;
+        bottom: auto;
+        left: auto;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+        margin: 30px 20px;
+    }
+
+    .info h5 {
+        position: relative;
+        bottom: auto;
+        right: auto;
+        width: 100%;
+        text-align: center;
+    }
+
+    .container-taj {
+        position: relative;
+        top: auto;
+        margin: 50px 30px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .container-taj h2 {
+        margin: 0 0 20px 0;
+        width: 100%;
+    }
+
+    .hotel-cards {
+        width: 100%;
+        height: auto;
+        position: relative;
+        right: auto;
+        margin-top: 80px;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 25px;
+    }
+
+    .hotel-cards h4 {
+        position: relative;
+        bottom: auto;
+        left: auto;
+        width: 100%;
+        text-align: center;
+    }
+
+    .hotel {
+        position: relative;
+        left: auto;
+        bottom: auto;
+        width: 45%;
+        padding: 15px;
+    }
+
+    .hotel img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+    }
+
+    .food-card {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 25px;
+    }
+
+    .food-details {
+        position: relative;
+        right: auto;
+        margin: 20px;
+    }
+
+    .food-details img {
+        max-width: 100%;
+        height: 150px;
+        object-fit: cover;
+    }
+
+    .food-details h4 {
+        position: relative;
+        bottom: auto;
+        margin-top: 10px;
+    }
+
+    .book-now {
+        margin: 30px auto;
+        top: auto;
+    }
+}
+
+/* Tablet */
+@media screen and (max-width: 768px) {
+
+    .hero {
+        height: 300px;
+        background-size: cover;
+        background-position: center;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+        right: auto;
+        margin: 0;
+    }
+
+    .hero h3 {
+        font-size: 30px;
+        right: auto;
+        top: auto;
+    }
+
+    .destination-taj {
+        right: auto;
+        margin: 15px;
+        margin-top: 150px;
+        font-size: 14px;
+    }
+
+    .about h2 {
+        position: relative;
+        top: auto;
+        right: auto;
+        margin: 25px 15px;
+        font-size: 26px;
+    }
+
+    .about {
+        width: calc(100% - 30px);
+        height: auto;
+        min-height: 130px;
+        margin: 15px;
+        font-size: 17px;
+    }
+
+    .tajicon svg {
+        position: relative;
+        top: auto;
+        right: auto;
+        margin: 10px;
+    }
+
+    .info {
+        position: relative;
+        left: auto;
+        bottom: auto;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+        margin: 20px 15px;
+    }
+
+    .info h5 {
+        position: relative;
+        bottom: auto;
+        right: auto;
+        grid-column: 1 / -1;
+        text-align: center;
+        font-size: 22px;
+    }
+
+    .info-section {
+        width: 100%;
+        height: 150px;
+    }
+
+    .info-section h4 {
+        left: auto;
+    }
+
+    .info p {
+        right: auto;
+        top: auto;
+        padding-top: 65px;
+    }
+
+    .container-taj {
+        position: relative;
+        top: auto;
+        margin: 40px 15px;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .container-taj h2 {
+        margin: 0;
+        grid-column: 1 / -1;
+        font-size: 28px;
+    }
+
+    .taj-images {
+        width: 100%;
+        height: 220px;
+    }
+
+    .taj-images img {
+        height: 160px;
+        width: 90%;
+    }
+
+    .taj-images h3 {
+        left: auto;
+        text-align: center;
+        font-size: 18px;
+    }
+
+    .hotel-cards {
+        width: 100%;
+        height: auto;
+        right: auto;
+        margin-top: 60px;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+    }
+
+    .hotel-cards h4 {
+        left: auto;
+        bottom: auto;
+        width: 100%;
+        text-align: center;
+        font-size: 28px;
+    }
+
+    .hotel {
+        left: auto;
+        bottom: auto;
+        width: 80%;
+        padding: 15px;
+    }
+
+    .hotel img {
+        width: 100%;
+        height: 170px;
+        object-fit: cover;
+    }
+
+    .food-card {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .food-card h3 {
+        margin: 20px 0;
+        white-space: normal;
+        text-align: center;
+        font-size: 26px;
+    }
+
+    .food-details {
+        right: auto;
+        margin: 15px;
+        text-align: center;
+    }
+
+    .food-details img {
+        width: 100%;
+        max-width: 300px;
+        height: 170px;
+        margin: 0;
+    }
+
+    .food-details h4 {
+        position: relative;
+        bottom: auto;
+        margin: 10px 0;
+        white-space: normal;
+        justify-content: center;
+    }
+
+    .book-now {
+        margin: 30px auto;
+        width: 80%;
+        height: auto;
+        min-height: 180px;
+        top: auto;
+    }
+
+    .Book-now {
+        margin: 15px auto;
+        display: block;
+    }
+}
+
+/* Mobile */
+@media screen and (max-width: 480px) {
+
+    .hero {
+        height: 230px;
+        background-size: cover;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero h3 {
+        font-size: 23px;
+    }
+
+    .destination-taj {
+        margin-top: 120px;
+        padding: 8px;
+        font-size: 12px;
+    }
+
+    .about h2 {
+        font-size: 23px;
+        margin: 20px 12px;
+    }
+
+    .about {
+        width: calc(100% - 24px);
+        margin: 12px;
+        padding: 12px;
+        font-size: 15px;
+    }
+
+    .info {
+        grid-template-columns: 1fr;
+        margin: 20px 12px;
+    }
+
+    .info h5 {
+        font-size: 20px;
+    }
+
+    .info-section {
+        width: 100%;
+        height: 140px;
+    }
+
+    .container-taj {
+        grid-template-columns: 1fr;
+        margin: 30px 12px;
+    }
+
+    .container-taj h2 {
+        font-size: 25px;
+    }
+
+    .taj-images {
+        width: 100%;
+        height: 230px;
+    }
+
+    .taj-images img {
+        height: 175px;
+    }
+
+    .taj-images h3 {
+        font-size: 19px;
+    }
+
+    .hotel-cards {
+        flex-direction: column;
+        align-items: center;
+        margin-top: 40px;
+        gap: 20px;
+    }
+
+    .hotel-cards h4 {
+        font-size: 25px;
+        white-space: normal;
+    }
+
+    .hotel {
+        width: 90%;
+    }
+
+    .hotel img {
+        width: 100%;
+        height: 150px;
+    }
+
+    .hotel h5 {
+        font-size: 17px;
+        white-space: normal;
+    }
+
+    .food-card h3 {
+        font-size: 23px;
+        white-space: normal;
+        margin: 15px;
+    }
+
+    .food-details {
+        width: 90%;
+        margin: 10px;
+    }
+
+    .food-details img {
+        width: 100%;
+        max-width: 100%;
+        height: 150px;
+    }
+
+    .food-details h4 {
+        font-size: 16px;
+        white-space: normal;
+    }
+
+    .book-now {
+        width: 90%;
+        margin: 25px auto;
+        padding: 15px;
+    }
+
+    .Book-now {
+        font-size: 17px;
+        padding: 10px 15px;
+    }
+}

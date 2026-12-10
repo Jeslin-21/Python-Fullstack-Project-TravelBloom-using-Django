@@ -1,0 +1,957 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.hero-mysore {
+    height: 240px;
+    width: 100%;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)),
+        url("https://images.unsplash.com/photo-1600112356915-089abb8fc71a?w=1600");
+    background-size: 100% 500px;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.hero-mysore h1 {
+    color: rgb(255, 253, 254);
+    font-size: 65px;
+    font-weight: 500;
+    font-family: Georgia, serif;
+    font-style: italic;
+    display: flex;
+    position: relative;
+    margin-bottom: 360px;
+    margin-right: 120px;
+    right: 60px;
+    text-shadow: 0px 8px 19px black;
+    white-space: nowrap;
+}
+
+.destination-mysore {
+    display: flex;
+    background-color: rgb(105, 35, 85);
+    padding: 10px;
+    position: relative;
+    right: 720px;
+    white-space: nowrap;
+    margin-top: 160px;
+    border-radius: 3px;
+    color: white;
+    font-size: 16px;
+}
+
+.destination-mysore:hover {
+    background-color: rgb(65, 15, 50);
+}
+
+.hero-mysore h3 {
+    color: white;
+    display: flex;
+    position: relative;
+    right: 400px;
+    top: 10px;
+    font-size: 50px;
+    font-family: Georgia, serif;
+    font-style: oblique;
+    text-shadow: 0px 8px 24px black;
+    white-space: nowrap;
+}
+
+.about-mysore {
+    display: flex;
+    height: 150px;
+    width: 400px;
+    background-color: rgb(235, 215, 230);
+    color: black;
+    margin-top: 60px;
+    margin-left: 60px;
+    box-shadow: 5px 5px 5px rgb(175, 125, 160);
+    padding: 8px;
+    border-radius: 2px;
+    font-weight: 400;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 18px;
+}
+
+.about-mysore h2 {
+    display: flex;
+    position: absolute;
+    top: 310px;
+    color: black;
+    right: 1050px;
+    white-space: nowrap;
+    font-family: 'Arial Narrow Bold', sans-serif;
+    font-size: 30px;
+    text-shadow: none;
+}
+
+.mysoreicon svg {
+    display: flex;
+    position: absolute;
+    top: 7px;
+    right: 203px;
+    color: rgb(90, 30, 75);
+}
+
+.info-sectionmysore {
+    display: flex;
+    height: 160px;
+    width: 165px;
+    border: 5px solid rgb(117, 108, 115);
+    text-align: center;
+    border-radius: 5px;
+    background-color: rgb(248, 240, 246);
+    box-shadow: 3px 5px 8px;
+    padding: 10px;
+    white-space: nowrap;
+}
+
+.info-mysore {
+    display: flex;
+    position: absolute;
+    justify-content: space-between;
+    align-items: center;
+    bottom: 50px;
+    left: 530px;
+    column-gap: 25px;
+}
+
+.info-mysore h5 {
+    display: inline-block;
+    position: absolute;
+    font-size: 25px;
+    font-family: Arial, sans-serif;
+    bottom: 175px;
+    right: 500px;
+    font-weight: 700;
+}
+
+.info-mysore h4 {
+    font-size: 20px;
+    color: black;
+    font-weight: 600;
+    position: relative;
+    left: 30px;
+    justify-content: center;
+}
+
+.info-mysore h3 {
+    padding-top: 90px;
+    position: relative;
+    font-size: 17px;
+    font-weight: 400;
+    color: black;
+    justify-content: center;
+    right: 50px;
+    top: 2px;
+}
+
+.info-sectionmysore svg {
+    color: rgb(90, 30, 75);
+    font-size: 32px;
+    margin-left: 10px;
+    margin-bottom: 10px;
+}
+
+.container-mysore {
+    display: flex;
+    position: absolute;
+    top: 600px;
+    gap: 20px;
+    margin-left: 60px;
+}
+
+.container-mysore h2 {
+    display: flex;
+    margin-top: -320px;
+    margin-left: -70px;
+    color: black;
+    font-size: 35px;
+    font-family: 'Times New Roman', Times, serif;
+    text-shadow: none;
+}
+
+.mysore-images,
+.mysore-images2 {
+    height: 250px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    background-color: rgb(235, 215, 230);
+    border-radius: 3px;
+    object-fit: cover;
+    box-shadow: 3px 4px 7px rgb(145, 90, 125);
+}
+
+.mysore-images img,
+.mysore-images2 img {
+    height: 200px;
+    width: 85%;
+    margin-top: 20px;
+    object-fit: cover;
+    display: block;
+}
+
+.mysore-images h3,
+.mysore-images2 h3 {
+    color: black;
+    width: 100%;
+    display: block;
+    font-size: 23px;
+    font-weight: 500;
+    position: relative;
+    left: 80px;
+    margin: 0;
+    white-space: nowrap;
+}
+
+.container-mysore2 {
+    display: flex;
+    position: absolute;
+    top: 900px;
+    gap: 20px;
+    margin-left: 60px;
+}
+
+.highlights-mysore h2 {
+    margin-top: 650px;
+    margin-left: 650px;
+    color: black;
+    display: flex;
+    font-size: 35px;
+    font-weight: 500;
+    text-shadow: none;
+}
+
+.highlights-mysore h4 {
+    display: flex;
+    height: 40px;
+    width: 570px;
+    position: relative;
+    left: 770px;
+    top: 435px;
+    color: black;
+    font-size: 20px;
+    background-color: rgb(235, 215, 230);
+    border-radius: 5px;
+    font-family: 'Times New Roman', Times, serif;
+    padding: 5px 7px;
+}
+
+.hotel-cardsmysore {
+    display: flex;
+    margin-top: 600px;
+    column-gap: 40px;
+    width: 1000px;
+    height: 390px;
+    position: relative;
+    right: 50px;
+}
+
+.hotel-cardsmysore h4 {
+    color: black;
+    font-size: 35px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 600;
+    position: relative;
+    bottom: 130px;
+    white-space: nowrap;
+    left: 120px;
+}
+
+.hotel-mysore {
+    display: block;
+    width: 450px;
+    position: relative;
+    left: -400px;
+    align-items: center;
+    justify-content: center;
+    column-gap: 20px;
+    background-color: rgb(235, 215, 230);
+    padding: 10px 30px;
+    bottom: 40px;
+    border-radius: 5px;
+    box-shadow: 4px 4px 6px rgb(145, 90, 125);
+}
+
+.hotel-mysore img {
+    display: flex;
+    height: 180px;
+    min-width: 190px;
+}
+
+.hotel-mysore h5 {
+    color: rgb(65, 15, 50);
+    font-size: 20px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.hotel-mysore h6 {
+    color: rgb(65, 15, 50);
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.hotel-mysore h3 {
+    color: black;
+    font-size: 19px;
+}
+
+.food-cardmysore {
+    display: flex;
+    column-gap: 30px;
+    position: relative;
+}
+
+.food-cardmysore > h3 {
+    display: flex;
+    white-space: nowrap;
+    font-weight: 500;
+    font-size: 32px;
+    margin-left: 50px;
+    margin-bottom: 70px;
+    color: rgb(65, 15, 50);
+}
+
+.food-detailsmysore {
+    position: relative;
+    right: 520px;
+    margin-top: 80px;
+}
+
+.food-detailsmysore img {
+    height: 150px;
+    min-width: 166px;
+    position: relative;
+    left: 100px;
+    border-radius: 4px;
+}
+
+.food-detailsmysore h4 {
+    font-size: 20px;
+    margin-top: -60px;
+    display: flex;
+    white-space: nowrap;
+    color: rgb(65, 15, 50);
+    position: relative;
+    bottom: -70px;
+    left: 110px;
+    font-weight: 500;
+}
+
+.book-nowmysore {
+    height: 200px;
+    width: 220px;
+    border-radius: 3px;
+    margin-left: 1060px;
+    margin-top: -170px;
+    position: relative;
+    top: 0;
+    box-shadow: 3px 4px 8px rgb(145, 90, 125);
+    padding: 8px;
+    color: black;
+}
+
+.Book-nowmysore {
+    color: white;
+    background-color: rgb(105, 35, 85);
+    padding: 15px 30px;
+    margin-left: 23px;
+    margin-top: 17px;
+    font-size: 25px;
+    font-weight: 400;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 4px;
+}
+
+.Book-nowmysore:hover {
+    background-color: rgb(65, 15, 50);
+    transition: 0.4s;
+    border-radius: 4px;
+}
+
+
+
+/* =========================================
+   RESPONSIVE DESIGN - MYSORE
+========================================= */
+
+
+/* LAPTOPS AND MEDIUM DESKTOPS */
+@media screen and (max-width: 1200px) {
+
+    .hero-mysore {
+        background-size: cover;
+        background-position: center;
+    }
+
+    .hero-mysore h1 {
+        font-size: 55px;
+        margin: 0;
+        right: auto;
+    }
+
+    .hero-mysore h3 {
+        font-size: 40px;
+        right: auto;
+    }
+
+    .destination-mysore {
+        right: auto;
+        margin-left: 15px;
+    }
+
+    .about-mysore {
+        width: 350px;
+        height: auto;
+        min-height: 140px;
+        margin: 40px 30px;
+    }
+
+    .about-mysore h2 {
+        position: relative;
+        top: auto;
+        right: auto;
+        left: auto;
+        white-space: normal;
+    }
+
+    .mysoreicon svg {
+        position: relative;
+        top: auto;
+        right: auto;
+    }
+
+    .info-mysore {
+        position: relative;
+        left: auto;
+        bottom: auto;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        margin: 30px auto;
+    }
+
+    .info-mysore h5 {
+        position: relative;
+        bottom: auto;
+        right: auto;
+        width: 100%;
+        text-align: center;
+    }
+
+    .info-mysore h4,
+    .info-mysore h3 {
+        left: auto;
+        right: auto;
+        top: auto;
+        padding-top: 0;
+    }
+
+    .container-mysore,
+    .container-mysore2 {
+        position: relative;
+        top: auto;
+        margin: 40px auto;
+        padding: 0 25px;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .container-mysore h2 {
+        margin: 0;
+        width: 100%;
+    }
+
+    .mysore-images,
+    .mysore-images2 {
+        width: 280px;
+    }
+
+    .mysore-images h3,
+    .mysore-images2 h3 {
+        left: auto;
+        text-align: center;
+        white-space: normal;
+    }
+
+    .highlights-mysore h2 {
+        margin: 70px 0 20px;
+        justify-content: center;
+    }
+
+    .highlights-mysore h4 {
+        position: relative;
+        left: auto;
+        top: auto;
+        margin: 15px auto;
+        max-width: 90%;
+    }
+
+    .hotel-cardsmysore {
+        width: 100%;
+        height: auto;
+        right: auto;
+        margin-top: 100px;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 25px;
+    }
+
+    .hotel-cardsmysore h4 {
+        position: relative;
+        bottom: auto;
+        left: auto;
+        width: 100%;
+        text-align: center;
+    }
+
+    .hotel-mysore {
+        left: auto;
+        bottom: auto;
+        width: 45%;
+    }
+
+    .hotel-mysore img {
+        width: 100%;
+        max-width: 100%;
+        object-fit: cover;
+    }
+
+    .food-cardmysore {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .food-cardmysore > h3 {
+        margin: 20px;
+        white-space: normal;
+    }
+
+    .food-detailsmysore {
+        right: auto;
+        margin: 20px;
+        text-align: center;
+    }
+
+    .food-detailsmysore img,
+    .food-detailsmysore h4 {
+        left: auto;
+    }
+
+    .food-detailsmysore h4 {
+        position: relative;
+        bottom: auto;
+        margin-top: 10px;
+        white-space: normal;
+        justify-content: center;
+    }
+
+    .book-nowmysore {
+        margin: 30px auto;
+        top: auto;
+    }
+
+    .Book-nowmysore {
+        display: block;
+        margin: 15px auto;
+    }
+}
+
+
+/* TABLETS */
+@media screen and (max-width: 768px) {
+
+    .hero-mysore {
+        height: 220px;
+        background-size: cover;
+        justify-content: center;
+    }
+
+    .hero-mysore h1 {
+        font-size: 42px;
+        margin: 0;
+        right: auto;
+        white-space: normal;
+        text-align: center;
+    }
+
+    .hero-mysore h3 {
+        font-size: 28px;
+        right: auto;
+        top: auto;
+        white-space: normal;
+    }
+
+    .destination-mysore {
+        font-size: 14px;
+        padding: 8px;
+        margin: 10px;
+    }
+
+    .about-mysore {
+        width: 85%;
+        height: auto;
+        min-height: 130px;
+        margin: 35px auto;
+        padding: 12px;
+        font-size: 17px;
+    }
+
+    .about-mysore h2 {
+        font-size: 25px;
+    }
+
+    .info-mysore {
+        gap: 15px;
+        padding: 10px;
+    }
+
+    .info-sectionmysore {
+        width: 145px;
+        height: 145px;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .info-sectionmysore svg {
+        font-size: 28px;
+        margin: 0;
+    }
+
+    .info-mysore h4 {
+        font-size: 18px;
+    }
+
+    .info-mysore h3 {
+        font-size: 15px;
+    }
+
+    .container-mysore,
+    .container-mysore2 {
+        margin: 30px auto;
+        padding: 0 15px;
+        gap: 20px;
+    }
+
+    .container-mysore h2 {
+        font-size: 28px;
+    }
+
+    .mysore-images,
+    .mysore-images2 {
+        width: 45%;
+        height: auto;
+        min-height: 220px;
+    }
+
+    .mysore-images img,
+    .mysore-images2 img {
+        width: 90%;
+        height: 160px;
+    }
+
+    .mysore-images h3,
+    .mysore-images2 h3 {
+        font-size: 19px;
+        left: auto;
+        text-align: center;
+        white-space: normal;
+    }
+
+    .highlights-mysore h2 {
+        font-size: 29px;
+        margin: 50px 0 20px;
+        text-align: center;
+    }
+
+    .highlights-mysore h4 {
+        width: 90%;
+        height: auto;
+        min-height: 40px;
+        font-size: 17px;
+        justify-content: center;
+    }
+
+    .hotel-cardsmysore {
+        margin-top: 60px;
+        gap: 20px;
+    }
+
+    .hotel-cardsmysore h4 {
+        font-size: 28px;
+        white-space: normal;
+    }
+
+    .hotel-mysore {
+        width: 85%;
+        max-width: 450px;
+        padding: 15px;
+    }
+
+    .hotel-mysore img {
+        height: 180px;
+    }
+
+    .hotel-mysore h5 {
+        font-size: 19px;
+    }
+
+    .hotel-mysore h6 {
+        font-size: 17px;
+    }
+
+    .food-cardmysore {
+        gap: 20px;
+    }
+
+    .food-cardmysore > h3 {
+        font-size: 27px;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .food-detailsmysore {
+        width: 40%;
+        margin: 15px;
+    }
+
+    .food-detailsmysore img {
+        width: 100%;
+        max-width: 200px;
+        height: 140px;
+    }
+
+    .food-detailsmysore h4 {
+        font-size: 17px;
+    }
+
+    .book-nowmysore {
+        width: 220px;
+        margin: 30px auto;
+    }
+
+    .Book-nowmysore {
+        font-size: 21px;
+    }
+}
+
+
+/* MOBILE PHONES */
+@media screen and (max-width: 480px) {
+
+    .hero-mysore {
+        height: 180px;
+    }
+
+    .hero-mysore h1 {
+        font-size: 32px;
+        padding: 10px;
+    }
+
+    .hero-mysore h3 {
+        font-size: 23px;
+    }
+
+    .destination-mysore {
+        font-size: 12px;
+        padding: 7px;
+    }
+
+    .about-mysore {
+        width: 92%;
+        margin: 25px auto;
+        padding: 12px;
+        font-size: 16px;
+    }
+
+    .about-mysore h2 {
+        font-size: 22px;
+    }
+
+    .info-mysore {
+        gap: 10px;
+        margin: 20px auto;
+    }
+
+    .info-sectionmysore {
+        width: 135px;
+        height: 135px;
+        border-width: 3px;
+        padding: 5px;
+    }
+
+    .info-sectionmysore svg {
+        font-size: 25px;
+    }
+
+    .info-mysore h4 {
+        font-size: 16px;
+    }
+
+    .info-mysore h3 {
+        font-size: 13px;
+    }
+
+    .container-mysore,
+    .container-mysore2 {
+        margin: 25px auto;
+        padding: 0 12px;
+        gap: 15px;
+    }
+
+    .container-mysore h2 {
+        font-size: 24px;
+    }
+
+    .mysore-images,
+    .mysore-images2 {
+        width: 100%;
+        max-width: 330px;
+        min-height: 220px;
+    }
+
+    .mysore-images img,
+    .mysore-images2 img {
+        height: 170px;
+    }
+
+    .mysore-images h3,
+    .mysore-images2 h3 {
+        font-size: 18px;
+    }
+
+    .highlights-mysore h2 {
+        font-size: 25px;
+        margin-top: 35px;
+    }
+
+    .highlights-mysore h4 {
+        width: 92%;
+        font-size: 15px;
+        padding: 8px;
+    }
+
+    .hotel-cardsmysore {
+        margin-top: 40px;
+        gap: 20px;
+    }
+
+    .hotel-cardsmysore h4 {
+        font-size: 24px;
+    }
+
+    .hotel-mysore {
+        width: 92%;
+        padding: 12px;
+    }
+
+    .hotel-mysore img {
+        height: 150px;
+    }
+
+    .hotel-mysore h5 {
+        font-size: 18px;
+    }
+
+    .hotel-mysore h6,
+    .hotel-mysore h3 {
+        font-size: 16px;
+    }
+
+    .food-cardmysore > h3 {
+        font-size: 23px;
+        margin: 15px;
+    }
+
+    .food-detailsmysore {
+        width: 90%;
+        margin: 10px auto;
+    }
+
+    .food-detailsmysore img {
+        width: 100%;
+        max-width: 220px;
+        height: 140px;
+    }
+
+    .food-detailsmysore h4 {
+        font-size: 16px;
+    }
+
+    .book-nowmysore {
+        width: 90%;
+        max-width: 220px;
+        height: auto;
+        min-height: 180px;
+        margin: 25px auto;
+    }
+
+    .Book-nowmysore {
+        font-size: 18px;
+        padding: 12px 20px;
+    }
+}
+
+
+/* VERY SMALL MOBILE PHONES */
+@media screen and (max-width: 350px) {
+
+    .hero-mysore h1 {
+        font-size: 27px;
+    }
+
+    .about-mysore {
+        font-size: 14px;
+    }
+
+    .info-sectionmysore {
+        width: 120px;
+        height: 125px;
+    }
+
+    .mysore-images,
+    .mysore-images2 {
+        width: 100%;
+    }
+
+    .hotel-mysore {
+        width: 95%;
+    }
+
+    .food-cardmysore > h3 {
+        font-size: 20px;
+    }
+}
+
+
+/* PREVENT HORIZONTAL OVERFLOW */
+@media screen and (max-width: 1200px) {
+    .hero-mysore,
+    .about-mysore,
+    .info-mysore,
+    .container-mysore,
+    .container-mysore2,
+    .hotel-cardsmysore,
+    .food-cardmysore {
+        max-width: 100%;
+    }
+
+    .mysore-images img,
+    .mysore-images2 img,
+    .hotel-mysore img,
+    .food-detailsmysore img {
+        max-width: 100%;
+    }
+}
+

@@ -1,0 +1,338 @@
+.booking {
+    width: 400px;
+    margin: 60px auto;
+    padding: 30px;
+
+    background-color: white;
+    border-radius: 15px;
+
+    box-shadow: 0 4px 15px gray;
+
+    text-align: center;
+}
+
+/* Main heading */
+.booking h1 {
+    color: darkgreen;
+    font-size: 30px;
+    display: flex;
+    margin-bottom: 150px;
+    text-shadow: none;
+}
+
+/* Destination name */
+.booking h2 {
+    color: rgb(4, 4, 88);
+    font-size: 23px;
+    display: flex;
+    position: relative;
+    top:13px;
+    text-shadow: none;
+    left:20px;
+}
+
+/* Price paragraph */
+.booking p {
+    color: black;
+    font-size: 18px;
+}
+
+/* Label */
+.booking label {
+    display: block;
+    margin-top: 20px;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+/* Input field */
+.booking input {
+    width: 90%;
+    padding: 12px;
+    margin-top: 10px;
+
+    border: 1px solid gray;
+    border-radius: 8px;
+
+    font-size: 16px;
+}
+
+/* Total amount */
+.booking h3 {
+    color: green;
+    font-size: 22px;
+    margin-top: 25px;
+    right:10px;
+}
+
+.booking h4{
+    color:rgb(64, 15, 110);
+    font-size: 20px;
+    margin-top: 22px;
+}
+/* Confirm button */
+.booking button {
+    width: 100%;
+    padding: 12px;
+    background-color: darkgreen;
+    color: white;
+     border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+/* Button hover */
+.booking button:hover {
+    background-color: seagreen;
+}
+
+
+
+
+.receipt {
+    max-width: 550px;
+    margin: 40px auto;
+    padding: 35px;
+    background: white;
+    border: 2px solid #087e8b;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+    background-color: rgb(255, 238, 241);
+}
+
+.receipt-header {
+    text-align: center;
+}
+
+.receipt-header h1 {
+     
+    color: #13833e;
+    font-size: 35px;
+}
+
+.receipt-header h2 {
+    color: #7a105b;
+    font-size: 24px;
+     text-align: center;
+     width: 100%;
+     margin: 10px 0;
+     display: block;
+     left: -76px;
+     top:-10px;
+     white-space: nowrap;
+    
+    
+}
+
+.receipt-details {
+    margin-top: 25px;
+}
+
+.receipt-details p {
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+    color: #333;
+}
+
+.receipt-total {
+    text-align: right;
+    color: #087e8b;
+    margin-top: 20px;
+}
+
+.receipt-status {
+    text-align: center;
+    color: green;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.receipt-note {
+    text-align: center;
+    color: #666;
+}
+
+.receipt-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.receipt-buttons button {
+    flex: 1;
+    padding: 12px;
+    background: #9e0d73;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.receipt-buttons button:hover {
+    background: #61073b;
+}
+
+
+/* Responsive Booking Form and Receipt */
+
+/* Tablets */
+@media screen and (max-width: 768px) {
+
+    .booking {
+        width: 90%;
+        max-width: 400px;
+        margin: 40px auto;
+        padding: 25px;
+        box-sizing: border-box;
+    }
+
+    .booking h1 {
+        font-size: 26px;
+        margin-bottom: 80px;
+    }
+
+    .booking h2 {
+        font-size: 21px;
+        left: 10px;
+    }
+
+    .booking input {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .receipt {
+        width: 90%;
+        max-width: 550px;
+        padding: 25px;
+        box-sizing: border-box;
+    }
+
+    .receipt-header h1 {
+        font-size: 30px;
+    }
+
+    .receipt-header h2 {
+        font-size: 21px;
+        white-space: normal;
+    }
+}
+
+/* Mobile Phones */
+@media screen and (max-width: 480px) {
+
+    .booking {
+        width: 95%;
+        margin: 25px auto;
+        padding: 20px;
+    }
+
+    .booking h1 {
+        font-size: 23px;
+        margin-bottom: 60px;
+    }
+
+    .booking h2 {
+        font-size: 19px;
+        left: 5px;
+    }
+
+    .booking p {
+        font-size: 16px;
+    }
+
+    .booking label {
+        font-size: 15px;
+    }
+
+    .booking input {
+        width: 100%;
+        font-size: 15px;
+        box-sizing: border-box;
+    }
+
+    .booking h3 {
+        font-size: 19px;
+    }
+
+    .booking h4 {
+        font-size: 18px;
+    }
+
+    .booking button {
+        font-size: 16px;
+    }
+
+    .receipt {
+        width: 95%;
+        margin: 20px auto;
+        padding: 18px;
+    }
+
+    .receipt-header h1 {
+        font-size: 25px;
+    }
+
+    .receipt-header h2 {
+        font-size: 18px;
+        white-space: normal;
+        left: 0;
+        top: 0;
+    }
+
+    .receipt-details p {
+        font-size: 14px;
+        overflow-wrap: anywhere;
+    }
+
+    .receipt-total {
+        font-size: 18px;
+    }
+
+    .receipt-buttons {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .receipt-buttons button {
+        width: 100%;
+    }
+}
+
+/* Laptop Responsive Design */
+@media screen and (min-width: 769px) and (max-width: 1440px) {
+
+    .booking {
+        width: 400px;
+        max-width: 90%;
+        margin: 50px auto;
+        box-sizing: border-box;
+    }
+
+    .booking input {
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    .receipt {
+        width: 550px;
+        max-width: 90%;
+        margin: 40px auto;
+        box-sizing: border-box;
+    }
+
+    .receipt-header h2 {
+        white-space: normal;
+    }
+
+    .receipt-buttons {
+        display: flex;
+        gap: 12px;
+    }
+
+    .receipt-buttons button {
+        min-width: 0;
+    }
+}

@@ -1,0 +1,119 @@
+
+.dest-head {
+    background-image:
+    linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)),
+    url('https://static.vecteezy.com/system/resources/thumbnails/007/511/038/small_2x/panoramic-landscape-of-maldives-beach-tropical-panorama-luxury-water-villa-resort-with-wooden-pier-or-jetty-luxury-travel-destination-background-for-summer-holiday-and-vacation-concept-photo.jpg');
+
+    width: 100%;
+    height: 150px;
+    padding-bottom: 10px;
+}
+
+.dest {
+    display: flex;
+    font-size: 54px;
+    color: white;
+    font-weight: 600;
+    font-family: cursive;
+    text-shadow: black 2px 2px 5px;
+    padding-left: 300px;
+}
+
+.exp {
+    display: flex;
+    font-size: 44px;
+    color: rgb(233, 214, 214);
+    font-family: cursive;
+    font-weight: 600;
+    text-shadow: black 2px 2px 5px;
+    padding-left: 200px;
+}
+
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 260px);
+    justify-content: space-between;
+    gap: 30px;
+
+    width: 100%;
+    box-sizing: border-box;
+    padding: 20px 80px;
+    position: relative;
+    margin-bottom: 30px;
+}
+
+.place {
+    width: 260px;
+    object-fit: cover;
+    overflow: hidden;
+    text-align: center;
+}
+
+.place img {
+    width: 260px;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+    border: 3px solid black;
+    box-shadow: 5px 5px 10px;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+
+.name {
+    color: black;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 500;
+    text-align: center;
+    display: block;
+    margin: 8px 0;
+}
+
+
+.btn2 {
+    display: inline-block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 7px 0;
+    text-align: center;
+    color: white;
+    background: linear-gradient(rgb(228, 51, 119), rgb(243, 44, 124));
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 6px;
+    border: 4px solid rgb(221, 23, 99);
+    font-family: Arial, Helvetica, sans-serif;
+    cursor: pointer;
+}
+
+.btn2:hover {
+    background-color: rgb(158, 21, 71);
+    transform: scale(1.05);
+    transition: 0.3s;
+    border-radius: 6px;
+}
+
+@media (max-width: 1150px) {
+    .gallery {
+        grid-template-columns: repeat(3, 260px);
+        justify-content: center;
+    }
+}
+
+@media (max-width: 850px) {
+    .gallery {
+        grid-template-columns: repeat(2, 260px);
+        justify-content: center;
+    }
+}
+
+@media (max-width: 580px) {
+    .gallery {
+        grid-template-columns: 260px;
+        justify-content: center;
+        padding: 20px 10px;
+    }
+}

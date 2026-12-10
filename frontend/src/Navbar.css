@@ -1,0 +1,24 @@
+
+.navbar {
+  display: flex;
+  justify-content: space-evenly;
+  background: linear-gradient(rgb(204, 37, 101),rgb(168, 22, 76));
+  text-decoration: none;
+  color: white;
+  padding:15px 15px;
+  font-size: 18px;
+  
+
+}
+nav a{
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  font-size: 22px;
+}
+nav a:hover{
+  color:rgb(56, 67, 218);
+
+}
+
+

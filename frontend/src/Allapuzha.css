@@ -1,0 +1,937 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.hero-allapuzha {
+    height: 240px;
+    width: 100%;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)),
+        url("https://wallpaperaccess.com/full/9210596.jpg");
+    background-size: 100% 500px;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.hero-allapuzha h1 {
+    color: rgb(255, 253, 254);
+    font-size: 65px;
+    font-weight: 500;
+    font-family: Georgia, serif;
+    font-style: italic;
+    display: flex;
+    position: relative;
+    margin-bottom: 360px;
+    margin-right: 120px;
+    right: 60px;
+    text-shadow: 0px 8px 19px black;
+    white-space: nowrap;
+}
+
+.destination-allapuzha {
+    display: flex;
+    background-color: rgb(55, 185, 62);
+    padding: 10px;
+    position: relative;
+    right: 840px;
+    white-space: nowrap;
+    margin-top: 160px;
+    border-radius: 3px;
+    color: white;
+    font-size: 16px;
+}
+
+.destination-allapuzha:hover {
+    background-color: rgb(43, 110, 55);
+}
+
+.hero-allapuzha h3 {
+    color: white;
+    display: flex;
+    position: relative;
+    right: 490px;
+    top: 10px;
+    font-size: 50px;
+    font-family: Georgia, serif;
+    font-style: oblique;
+    text-shadow: 0px 8px 24px black;
+    white-space: nowrap;
+}
+
+.about-allapuzha {
+    display: flex;
+    height: 150px;
+    width: 400px;
+    background-color: rgb(220, 245, 220);
+    color: black;
+    margin-top: 60px;
+    margin-left: 60px;
+    box-shadow: 5px 5px 5px rgb(144, 190, 144);
+    padding: 8px;
+    border-radius: 2px;
+    font-weight: 400;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 18px;
+}
+
+.about-allapuzha h2 {
+    display: flex;
+    position: absolute;
+    top: 310px;
+    color: black;
+    right: 1000px;
+    white-space: nowrap;
+    font-family: 'Arial Narrow Bold', sans-serif;
+    font-size: 30px;
+    text-shadow: none;
+}
+
+.allapuzhaicon svg {
+    display: flex;
+    position: absolute;
+    top: 7px;
+    right: 243px;
+    color: rgb(20, 150, 90);
+}
+
+.info-sectionallapuzha {
+    display: flex;
+    height: 160px;
+    width: 165px;
+    border: 5px solid rgb(96, 107, 96);
+    text-align: center;
+    border-radius: 5px;
+    background-color: rgb(225, 245, 225);
+    box-shadow: 3px 5px 8px;
+    padding: 10px;
+    white-space: nowrap;
+}
+
+.info-allapuzha {
+    display: flex;
+    position: absolute;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    bottom: 50px;
+    left: 530px;
+    column-gap: 25px;
+}
+
+.info-allapuzha h5 {
+    display: inline-block;
+    position: absolute;
+    font-size: 25px;
+    font-family: Arial, sans-serif;
+    bottom: 175px;
+    right: 500px;
+    font-weight: 700;
+}
+
+.info-allapuzha h4 {
+    font-size: 20px;
+    color: black;
+    font-weight: 600;
+    position: relative;
+    left: 30px;
+    justify-content: center;
+}
+
+.info-allapuzha h3 {
+    padding-top: 90px;
+    position: relative;
+    font-size: 17px;
+    font-weight: 400;
+    color: black;
+    justify-content: center;
+    right: 45px;
+    top: 2px;
+}
+
+.info-sectionallapuzha svg {
+    color: rgb(12, 130, 75);
+    font-size: 32px;
+    margin-left: 10px;
+    margin-bottom: 10px;
+}
+
+.container-allapuzha {
+    display: flex;
+    position: absolute;
+    top: 600px;
+    gap: 20px;
+    margin-left: 60px;
+}
+
+.container-allapuzha h2 {
+    display: flex;
+    margin-top: -320px;
+    margin-left: -70px;
+    color: black;
+    font-size: 35px;
+    font-family: 'Times New Roman', Times, serif;
+    text-shadow: none;
+}
+
+.allapuzha-images,
+.allapuzha-images2 {
+    height: 250px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    background-color: rgb(220, 245, 220);
+    border-radius: 3px;
+    object-fit: cover;
+    box-shadow: 3px 4px 7px rgb(75, 120, 75);
+}
+
+.allapuzha-images img,
+.allapuzha-images2 img {
+    height: 200px;
+    width: 85%;
+    margin-top: 20px;
+    object-fit: cover;
+    display: block;
+}
+
+.allapuzha-images h3,
+.allapuzha-images2 h3 {
+    color: black;
+    width: 100%;
+    display: block;
+    font-size: 23px;
+    font-weight: 500;
+    position: relative;
+    left: 80px;
+    margin: 0;
+    white-space: nowrap;
+}
+
+.container-allapuzha2 {
+    display: flex;
+    position: absolute;
+    top: 900px;
+    gap: 20px;
+    margin-left: 60px;
+}
+
+.highlights-allapuzha h2 {
+    margin-top: 650px;
+    margin-left: 650px;
+    color: black;
+    display: flex;
+    font-size: 35px;
+    font-weight: 500;
+    text-shadow: none;
+}
+
+.highlights-allapuzha h4 {
+    display: flex;
+    height: 40px;
+    width: 570px;
+    position: relative;
+    left: 770px;
+    top: 435px;
+    color: black;
+    font-size: 20px;
+    background-color: rgb(220, 245, 220);
+    border-radius: 5px;
+    font-family: 'Times New Roman', Times, serif;
+    padding: 5px 7px;
+}
+
+.hotel-cardsallapuzha {
+    display: flex;
+    margin-top: 600px;
+    column-gap: 40px;
+    width: 1000px;
+    height: 390px;
+    position: relative;
+    right: 50px;
+}
+
+.hotel-cardsallapuzha h4 {
+    color: black;
+    font-size: 35px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 600;
+    position: relative;
+    bottom: 130px;
+    white-space: nowrap;
+    left: 120px;
+}
+
+.hotel-allapuzha {
+    display: block;
+    width: 450px;
+    position: relative;
+    left: -400px;
+    align-items: center;
+    justify-content: center;
+    column-gap: 20px;
+    background-color: rgb(225, 245, 220);
+    padding: 10px 30px;
+    bottom: 40px;
+    border-radius: 5px;
+    box-shadow: 4px 4px 6px rgb(110, 170, 110);
+}
+
+.hotel-allapuzha img {
+    display: flex;
+    height: 180px;
+    min-width: 190px;
+}
+
+.hotel-allapuzha h5 {
+    color: rgb(35, 95, 55);
+    font-size: 20px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.hotel-allapuzha h6 {
+    color: rgb(30, 90, 45);
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.hotel-allapuzha h3 {
+    color: black;
+    font-size: 19px;
+}
+
+.food-cardallapuzha {
+    display: flex;
+    column-gap: 30px;
+    position: relative;
+}
+
+.food-cardallapuzha > h3 {
+    display: flex;
+    white-space: nowrap;
+    font-weight: 500;
+    font-size: 32px;
+    margin-left: 50px;
+    margin-bottom: 70px;
+    color: rgb(35, 95, 55);
+}
+
+.food-detailsallapuzha {
+    position: relative;
+    right: 520px;
+    margin-top: 80px;
+}
+
+.food-detailsallapuzha img {
+    height: 150px;
+    min-width: 166px;
+    position: relative;
+    left: 80px;
+    border-radius: 4px;
+}
+
+.food-detailsallapuzha h4 {
+    font-size: 20px;
+    margin-top: -60px;
+    display: flex;
+    white-space: nowrap;
+    color: rgb(35, 95, 55);
+    position: relative;
+    bottom: -70px;
+    left: 90px;
+    font-weight: 500;
+}
+
+.book-nowallapuzha {
+    height: 200px;
+    width: 220px;
+    border-radius: 3px;
+    margin-left: 1060px;
+    margin-top: -170px;
+    position: relative;
+    top: 0;
+    box-shadow: 3px 4px 8px rgb(110, 170, 110);
+    padding: 8px;
+    color: black;
+}
+
+.Book-nowallapuzha {
+    color: white;
+    background-color: rgb(110, 170, 110);
+    padding: 15px 30px;
+    margin-left: 23px;
+    margin-top: 17px;
+    font-size: 25px;
+    font-weight: 400;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 4px;
+}
+
+.Book-nowallapuzha:hover {
+    background-color: rgb(55, 125, 65);
+    transition: 0.4s;
+    border-radius: 4px;
+}
+
+
+
+
+/* =========================================
+   RESPONSIVE DESIGN - ALLAPUZHA
+   Keep this code at the bottom of CSS
+========================================= */
+
+
+/* LARGE LAPTOPS AND DESKTOPS */
+@media screen and (max-width: 1200px) {
+
+    .hero-allapuzha {
+        background-size: cover;
+        background-position: center;
+    }
+
+    .hero-allapuzha h1 {
+        font-size: 55px;
+        margin: 0;
+        margin-right: 0;
+        right: auto;
+    }
+
+    .hero-allapuzha h3 {
+        font-size: 40px;
+        right: auto;
+    }
+
+    .destination-allapuzha {
+        right: auto;
+        margin-left: 15px;
+    }
+
+    .about-allapuzha {
+        margin-left: 30px;
+        width: 350px;
+        height: auto;
+        min-height: 140px;
+    }
+
+    .about-allapuzha h2 {
+        position: relative;
+        top: auto;
+        right: auto;
+        left: auto;
+        white-space: normal;
+    }
+
+    .allapuzhaicon svg {
+        position: relative;
+        top: auto;
+        right: auto;
+    }
+
+    .info-allapuzha {
+        position: relative;
+        left: auto;
+        bottom: auto;
+        flex-wrap: wrap;
+        justify-content: center;
+        margin: 30px auto;
+    }
+
+    .info-allapuzha h5 {
+        position: relative;
+        bottom: auto;
+        right: auto;
+        width: 100%;
+        text-align: center;
+    }
+
+    .info-allapuzha h4,
+    .info-allapuzha h3 {
+        left: auto;
+        right: auto;
+        top: auto;
+        padding-top: 0;
+    }
+
+    .container-allapuzha,
+    .container-allapuzha2 {
+        position: relative;
+        top: auto;
+        margin: 40px auto;
+        padding: 0 25px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .container-allapuzha h2 {
+        margin: 0;
+        width: 100%;
+    }
+
+    .allapuzha-images,
+    .allapuzha-images2 {
+        width: 280px;
+    }
+
+    .allapuzha-images h3,
+    .allapuzha-images2 h3 {
+        left: auto;
+        text-align: center;
+        white-space: normal;
+    }
+
+    .highlights-allapuzha h2 {
+        margin: 70px 0 20px;
+        justify-content: center;
+    }
+
+    .highlights-allapuzha h4 {
+        position: relative;
+        left: auto;
+        top: auto;
+        margin: 15px auto;
+        max-width: 90%;
+    }
+
+    .hotel-cardsallapuzha {
+        width: 100%;
+        height: auto;
+        right: auto;
+        margin-top: 100px;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 25px;
+    }
+
+    .hotel-cardsallapuzha h4 {
+        position: relative;
+        bottom: auto;
+        left: auto;
+        width: 100%;
+        text-align: center;
+    }
+
+    .hotel-allapuzha {
+        left: auto;
+        bottom: auto;
+        width: 45%;
+    }
+
+    .hotel-allapuzha img {
+        width: 100%;
+        max-width: 100%;
+        object-fit: cover;
+    }
+
+    .food-cardallapuzha {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .food-cardallapuzha > h3 {
+        margin: 20px;
+        white-space: normal;
+    }
+
+    .food-detailsallapuzha {
+        right: auto;
+        margin: 20px;
+        text-align: center;
+    }
+
+    .food-detailsallapuzha img,
+    .food-detailsallapuzha h4 {
+        left: auto;
+    }
+
+    .food-detailsallapuzha h4 {
+        position: relative;
+        bottom: auto;
+        margin-top: 10px;
+        white-space: normal;
+        justify-content: center;
+    }
+
+    .book-nowallapuzha {
+        margin: 30px auto;
+        top: auto;
+    }
+
+    .Book-nowallapuzha {
+        display: block;
+        margin: 15px auto;
+    }
+}
+
+
+/* TABLETS */
+@media screen and (max-width: 768px) {
+
+    .hero-allapuzha {
+        height: 220px;
+        background-size: cover;
+        justify-content: center;
+    }
+
+    .hero-allapuzha h1 {
+        font-size: 42px;
+        margin: 0;
+        right: auto;
+        white-space: normal;
+        text-align: center;
+    }
+
+    .hero-allapuzha h3 {
+        font-size: 28px;
+        right: auto;
+        top: auto;
+        white-space: normal;
+    }
+
+    .destination-allapuzha {
+        font-size: 14px;
+        padding: 8px;
+        margin: 10px;
+    }
+
+    .about-allapuzha {
+        width: 85%;
+        height: auto;
+        min-height: 130px;
+        margin: 35px auto;
+        padding: 12px;
+        font-size: 17px;
+    }
+
+    .about-allapuzha h2 {
+        font-size: 25px;
+    }
+
+    .info-allapuzha {
+        gap: 15px;
+        padding: 10px;
+    }
+
+    .info-sectionallapuzha {
+        width: 145px;
+        height: 145px;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .info-sectionallapuzha svg {
+        font-size: 28px;
+        margin: 0;
+    }
+
+    .info-allapuzha h4 {
+        font-size: 18px;
+    }
+
+    .info-allapuzha h3 {
+        font-size: 15px;
+    }
+
+    .container-allapuzha,
+    .container-allapuzha2 {
+        margin: 30px auto;
+        padding: 0 15px;
+        gap: 20px;
+    }
+
+    .container-allapuzha h2 {
+        font-size: 28px;
+    }
+
+    .allapuzha-images,
+    .allapuzha-images2 {
+        width: 45%;
+        height: auto;
+        min-height: 220px;
+    }
+
+    .allapuzha-images img,
+    .allapuzha-images2 img {
+        width: 90%;
+        height: 160px;
+    }
+
+    .allapuzha-images h3,
+    .allapuzha-images2 h3 {
+        font-size: 19px;
+        left: auto;
+        text-align: center;
+        white-space: normal;
+    }
+
+    .highlights-allapuzha h2 {
+        font-size: 29px;
+        margin: 50px 0 20px;
+        text-align: center;
+    }
+
+    .highlights-allapuzha h4 {
+        width: 90%;
+        height: auto;
+        min-height: 40px;
+        font-size: 17px;
+        justify-content: center;
+    }
+
+    .hotel-cardsallapuzha {
+        margin-top: 60px;
+        gap: 20px;
+    }
+
+    .hotel-cardsallapuzha h4 {
+        font-size: 28px;
+        white-space: normal;
+    }
+
+    .hotel-allapuzha {
+        width: 85%;
+        max-width: 450px;
+        padding: 15px;
+    }
+
+    .hotel-allapuzha img {
+        height: 180px;
+    }
+
+    .hotel-allapuzha h5 {
+        font-size: 19px;
+    }
+
+    .hotel-allapuzha h6 {
+        font-size: 17px;
+    }
+
+    .food-cardallapuzha {
+        gap: 20px;
+    }
+
+    .food-cardallapuzha > h3 {
+        font-size: 27px;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .food-detailsallapuzha {
+        width: 40%;
+        margin: 15px;
+    }
+
+    .food-detailsallapuzha img {
+        width: 100%;
+        max-width: 200px;
+        height: 140px;
+    }
+
+    .food-detailsallapuzha h4 {
+        font-size: 17px;
+    }
+
+    .book-nowallapuzha {
+        width: 220px;
+        margin: 30px auto;
+    }
+
+    .Book-nowallapuzha {
+        font-size: 21px;
+    }
+}
+
+
+/* MOBILE PHONES */
+@media screen and (max-width: 480px) {
+
+    .hero-allapuzha {
+        height: 180px;
+    }
+
+    .hero-allapuzha h1 {
+        font-size: 32px;
+        padding: 10px;
+    }
+
+    .hero-allapuzha h3 {
+        font-size: 23px;
+    }
+
+    .destination-allapuzha {
+        font-size: 12px;
+        padding: 7px;
+    }
+
+    .about-allapuzha {
+        width: 92%;
+        margin: 25px auto;
+        padding: 12px;
+        font-size: 16px;
+    }
+
+    .about-allapuzha h2 {
+        font-size: 22px;
+    }
+
+    .info-allapuzha {
+        gap: 10px;
+        margin: 20px auto;
+    }
+
+    .info-sectionallapuzha {
+        width: 135px;
+        height: 135px;
+        border-width: 3px;
+        padding: 5px;
+    }
+
+    .info-sectionallapuzha svg {
+        font-size: 25px;
+    }
+
+    .info-allapuzha h4 {
+        font-size: 16px;
+    }
+
+    .info-allapuzha h3 {
+        font-size: 13px;
+    }
+
+    .container-allapuzha,
+    .container-allapuzha2 {
+        margin: 25px auto;
+        padding: 0 12px;
+        gap: 15px;
+    }
+
+    .container-allapuzha h2 {
+        font-size: 24px;
+    }
+
+    .allapuzha-images,
+    .allapuzha-images2 {
+        width: 100%;
+        max-width: 330px;
+        min-height: 220px;
+    }
+
+    .allapuzha-images img,
+    .allapuzha-images2 img {
+        height: 170px;
+    }
+
+    .allapuzha-images h3,
+    .allapuzha-images2 h3 {
+        font-size: 18px;
+    }
+
+    .highlights-allapuzha h2 {
+        font-size: 25px;
+        margin-top: 35px;
+    }
+
+    .highlights-allapuzha h4 {
+        width: 92%;
+        font-size: 15px;
+        padding: 8px;
+    }
+
+    .hotel-cardsallapuzha {
+        margin-top: 40px;
+        gap: 20px;
+    }
+
+    .hotel-cardsallapuzha h4 {
+        font-size: 24px;
+    }
+
+    .hotel-allapuzha {
+        width: 92%;
+        padding: 12px;
+    }
+
+    .hotel-allapuzha img {
+        height: 150px;
+    }
+
+    .hotel-allapuzha h5 {
+        font-size: 18px;
+    }
+
+    .hotel-allapuzha h6,
+    .hotel-allapuzha h3 {
+        font-size: 16px;
+    }
+
+    .food-cardallapuzha > h3 {
+        font-size: 23px;
+        margin: 15px;
+    }
+
+    .food-detailsallapuzha {
+        width: 90%;
+        margin: 10px auto;
+    }
+
+    .food-detailsallapuzha img {
+        width: 100%;
+        max-width: 220px;
+        height: 140px;
+    }
+
+    .food-detailsallapuzha h4 {
+        font-size: 16px;
+    }
+
+    .book-nowallapuzha {
+        width: 90%;
+        max-width: 220px;
+        height: auto;
+        min-height: 180px;
+        margin: 25px auto;
+    }
+
+    .Book-nowallapuzha {
+        font-size: 18px;
+        padding: 12px 20px;
+    }
+}
+
+
+/* VERY SMALL MOBILE PHONES */
+@media screen and (max-width: 350px) {
+
+    .hero-allapuzha h1 {
+        font-size: 27px;
+    }
+
+    .about-allapuzha {
+        font-size: 14px;
+    }
+
+    .info-sectionallapuzha {
+        width: 120px;
+        height: 125px;
+    }
+
+    .allapuzha-images,
+    .allapuzha-images2 {
+        width: 100%;
+    }
+
+    .hotel-allapuzha {
+        width: 95%;
+    }
+
+    .food-cardallapuzha > h3 {
+        font-size: 20px;
+    }
+}

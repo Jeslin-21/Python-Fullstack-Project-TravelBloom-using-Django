@@ -1,0 +1,1300 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+
+}
+
+.hero-golden{
+    height: 240px;
+    width: 100%;
+    background-image:linear-gradient(rgba(0, 0,  0, 0.2),rgba(0, 0, 0, 0.2)),
+     url("https://images.pexels.com/photos/16448130/pexels-photo-16448130.jpeg?cs=srgb&dl=pexels-harmanworld-16448130.jpg&fm=jpg");
+    background-size: 100% 500px;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    object-fit: cover;
+    overflow: hidden;
+
+}
+
+.hero-golden h1{
+    color: rgb(255, 253, 254);
+    font-size: 65px;
+    font-weight: 500;
+    font-family: Georgia, serif;
+    font-style: italic;
+    display: flex;
+    position: relative;
+    margin-bottom: 360px;
+    margin-right: 120px;
+     right: 60px;
+    text-shadow: 0px 8px 19px black;
+    white-space: nowrap;
+   
+
+}
+.destination-golden{
+    display: flex;
+    background-color:rgb(114, 43, 196);
+    padding: 10px 10px;
+    position: relative;
+    right: 1150px;
+    white-space: nowrap;
+    margin-top: 160px;
+    border-radius: 3px;
+    color: white;
+    font-size: 16px;
+}
+.destination-golden:hover{
+    background-color: rgb(101, 22, 138);
+}
+.hero-golden h3{
+    color:rgb(255, 255, 255);
+    display: flex;
+    position: relative;
+    right: 630px;
+    top:10px;
+    font-size: 50px;
+    font-family: georgia,serif;
+    font-style: oblique;
+    text-shadow: 0px 8px 24px black;
+    white-space: nowrap;
+}
+
+.about-golden h2{
+    display: flex;
+    position: absolute;
+    top: 310px;
+    color: black;
+    right: 940px;
+    white-space: nowrap;
+    font-family:'Arial Narrow Bold', sans-serif;
+    text-shadow: none;
+    font-size: 30px;
+}
+
+.about-golden {
+    display: flex;
+    height:150px;
+    width:400px;
+    background-color: rgb(255, 228, 179);
+    color: black;
+    margin-top: 60px;
+    margin-left: 60px;
+    /* border: 3px solid rgb(255, 127, 217); */
+    box-shadow: 5px 5px 5px rgb(233, 153, 5);
+    padding: 8px 8px;
+    border-radius: 2px;
+    font-weight: 400;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 19px;
+
+}
+
+.goldenicon svg {
+    display:flex;
+   position:absolute;
+   top:7px;
+   right:315px;
+   color:rgb(226, 125, 91);
+
+
+}
+.info-sectiongolden{
+      display: flex;
+      height:160px;
+      width:165px;
+      border:5px solid rgb(116, 111, 111);
+      text-align: center;
+      
+      border-radius: 5px;
+      background-color: rgb(255, 232, 190);
+      box-shadow: 3px 5px 8px;
+     padding: 10px;
+     white-space: nowrap;
+
+}
+.info-golden h5{
+    display: inline-block;
+    position: absolute;
+    font-size: 25px;
+    font-family: Arial, sans-serif;
+    bottom: 175px;
+    right: 500px;
+    font-weight: 700;
+}
+.info-golden{
+    display:flex;
+    position:absolute;
+    justify-content: space-between;
+    align-items: center;
+    bottom:50px;
+    left:530px;
+    column-gap: 25px;
+}
+.info-golden h4{
+
+    font-size:20px ;
+    color: black;
+    font-weight: 600;
+    position: relative;
+    left: 30px;
+    
+    justify-content: center;
+   
+}
+.info-golden h3{
+
+    padding-top:90px;
+    padding-right: -10px;
+    position:relative;
+    font-size: 17px;
+    font-weight: 400;
+    color: black; 
+    justify-content: center;
+    right:38px;
+    top:2px;
+
+}
+.info-sectiongolden svg{
+    /* border-radius: 50%; */
+    color:rgb(224, 149, 9);
+    /* background-color: rgb(255, 190, 230); */
+    font-size: 32px;
+    margin-left: 10px;
+    margin-bottom: 10px;
+    
+}
+.container-golden{
+    display:flex;
+    position: absolute;
+    top:600px;
+    gap: 20px;
+    margin-bottom:500px;
+    margin-left: 60px;
+   
+}
+
+
+.container-golden h2{
+    display: flex;
+    margin-top: -320px;
+    margin-left: -70px;
+   color: black;
+   text-shadow: none;
+   font-size: 35px;
+   font-family:  'Times New Roman', Times, serif;
+    
+}
+.golden-images{
+     height:250px;
+    width:300px; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    background-color: rgb(255, 223, 164);
+    border-radius: 3px;
+    object-fit: cover;
+    box-shadow: 3px 4px 7px black;
+    
+
+
+}
+.golden-images img{
+    height:200px;
+    width:85%;
+    margin-top: 20px;
+    object-fit: cover;
+    display: block;
+    align-items: center;
+    justify-content: center;
+  
+
+}
+ .golden-images h3{
+    color:black;
+    width: 100%;
+    display: block;
+    font-size: 23px;
+    font-weight: 500;
+     align-items: center;
+     justify-content: center;
+     position: relative;
+     left:80px;
+    margin: 0;
+   white-space: nowrap;
+  
+}
+.container-golden2{
+    display:flex;
+    position: absolute;
+    top:900px;
+    gap: 20px;
+    margin-bottom:500px;
+    margin-left: 60px;
+   
+}
+.golden-images2{
+     height:250px;
+    width:300px; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    background-color: rgb(255, 223, 164);
+    border-radius: 3px;
+    object-fit: cover;
+    box-shadow: 3px 4px 7px black;
+    
+
+
+}
+.golden-images2 h3{
+  color:black;
+    width: 100%;
+    display: block;
+    font-size: 23px;
+    font-weight: 500;
+     align-items: center;
+     justify-content: center;
+     position: relative;
+     left:80px;
+    margin: 0;
+   white-space: nowrap;
+}
+   .golden-images2 img{
+    height:200px;
+    width:85%;
+    margin-top: 20px;
+    object-fit: cover;
+    display: block;
+    align-items: center;
+    justify-content: center;
+  
+
+}
+.highlights-golden h2{
+    margin-top: 650px;
+    margin-left: 650px;
+    color: black;
+    display: flex;
+    font-size:35px ;
+    font-weight: 500;
+    text-shadow: none;
+
+}
+.highlights-golden h4{
+  display: flex;
+  height: 40px;
+  width: 570px;
+  position: relative;
+  left:770px;
+  top: 435px;
+  color: black;
+  font-size: 20px;
+  /* background-color: rgb(225, 193, 255); */
+   background-color:rgb(226, 226, 255);
+  border-radius: 5px;
+  font-family: 'Times New Roman', Times, serif;
+  padding:5px 7px;
+
+}
+
+.hotel-cardsgolden{
+    display:flex;
+    margin-top: 600px;
+    column-gap: 40px;
+    width: 1000px;
+    height: 390px;
+    position: relative;
+    right: 50px;
+}
+.hotel-cardsgolden h4{
+    color:black;
+    font-size: 35px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 600;
+    position: relative;
+    bottom: 130px;
+    white-space: nowrap;
+    left: 120px;
+
+}
+
+
+.hotel-golden{
+   display: block;
+   width: 450px;
+   position: relative;
+   left: -400px;
+   align-items: center;
+   justify-content: center;
+   column-gap: 20px;
+   /* background-color: rgb(239, 220, 255); */
+      background-color:rgb(234, 234, 255);
+   padding: 10px 30px;
+   bottom: 40px;
+   border-radius: 5px;
+   box-shadow: 4px 4px 6px rgb(115, 84, 201);
+
+}
+.hotel-golden img{
+    display: flex;
+    height:180px;
+    min-width:180px;
+   
+   
+}
+.hotel-golden h5{
+    color:rgb(57, 36, 134);
+    font-size: 20px;
+    font-weight: 500;
+    white-space: nowrap;
+
+}
+
+.hotel-golden h6{
+    color:rgb(6, 8, 112);
+    font-size: 18px;
+    font-weight: bold;
+}
+.hotel-golden h3{
+    color:black;
+    font-size: 19px;
+}
+.food-cardgolden{
+    display: flex;
+    column-gap: 30px;
+  
+   
+}
+.food-cardgolden h3{
+    display: flex;
+    white-space: nowrap;
+    font-weight: 500;
+    font-size: 32px;
+  margin-left: 50px;
+  margin-bottom: 70px;
+  color: rgb(47, 15, 77);
+}
+
+  .food-detailsgolden h4{
+      font-size: 22px;
+      margin-top: -40px;
+      display: flex;
+      white-space: nowrap;
+      color: rgb(0, 0, 0);
+      position: relative;
+      bottom: -60px;
+      left: -131px;
+      
+      
+  } 
+  .food-detailsgolden{
+    position: relative;
+    right: 520px;
+    margin-top: 80px;
+    /* column-gap: 20px; */
+  }
+  .food-detailsgolden img{
+    height:150px;
+    min-width: 166px;
+    position: relative;
+    left:-130px;
+    border-radius: 4px;
+   
+    /* margin-right:150px ; 
+    /* margin-top: 70px; */
+    /* margin-bottom: 50px;
+     margin-bottom:-270px;
+   */ 
+    
+  }
+   
+.book-nowgolden{
+    height:200px;
+    width:220px;
+    /* background-color: rgb(214, 231, 252); */
+    border-radius: 3px ;
+    /* border:1px solid rgb(255, 159, 247); */
+    margin-left: 1050px;
+    align-items: center;
+    justify-content: center;
+  position: relative;
+    margin-top: -170px;
+    top:0;
+ box-shadow: 3px 4px 8px rgb(140, 132, 247);
+ padding:8px 8px;
+ color: black;
+ 
+  
+}
+.Book-nowgolden{
+    color:white;
+    background-color: rgb(255, 200, 200);
+    padding:15px 30px;
+    margin-left: 23px;
+    margin-top: 17px;
+    font-size: 25px;
+    font-weight: 400;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 4px;
+}
+.Book-nowgolden:hover{
+    background-color: rgb(238, 69, 69);
+    transition: 0.4s;
+    border-radius: 4px;
+}
+.Book-nowgolden:hover h3{
+    margin-top: 10px;
+    margin-left: 20px;
+    font-size: 26px;
+}
+
+
+
+
+/* ==========================================
+   GOLDEN TEMPLE - RESPONSIVE DESIGN
+========================================== */
+
+
+/* LAPTOP SCREENS */
+@media screen and (min-width: 1025px) and (max-width: 1440px) {
+
+    .hero-golden {
+        background-size: cover;
+    }
+
+    .hero-golden h1 {
+        font-size: 55px;
+        margin: 0;
+        right: 0;
+    }
+
+    .hero-golden h3 {
+        font-size: 40px;
+        right: 250px;
+    }
+
+    .destination-golden {
+        right: 0;
+        margin-top: 0;
+    }
+
+    .about-golden {
+        width: 380px;
+        margin-left: 30px;
+    }
+
+    .about-golden h2 {
+        right: auto;
+        left: 30px;
+    }
+
+    .goldenicon svg {
+        right: auto;
+    }
+
+    .info-golden {
+        left: 430px;
+        column-gap: 15px;
+    }
+
+    .info-sectiongolden {
+        width: 140px;
+    }
+
+    .container-golden,
+    .container-golden2 {
+        margin-left: 30px;
+        gap: 15px;
+    }
+
+    .golden-images,
+    .golden-images2 {
+        width: 220px;
+    }
+
+    .highlights-golden h2 {
+        margin-left: 0;
+        justify-content: center;
+    }
+
+    .highlights-golden h4 {
+        left: auto;
+        width: 70%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hotel-cardsgolden {
+        width: 100%;
+        right: 0;
+        gap: 20px;
+    }
+
+    .hotel-golden {
+        left: 0;
+        width: 45%;
+    }
+
+    .food-detailsgolden {
+        right: 0;
+    }
+
+    .book-nowgolden {
+        margin-left: auto;
+        margin-right: 30px;
+    }
+
+}
+
+
+/* TABLET SCREENS */
+@media screen and (min-width: 601px) and (max-width: 1024px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    .hero-golden {
+        height: 220px;
+        background-size: cover;
+        justify-content: center;
+    }
+
+    .hero-golden h1 {
+        font-size: 45px;
+        margin: 0;
+        right: auto;
+    }
+
+    .hero-golden h3 {
+        font-size: 32px;
+        right: auto;
+        top: 35px;
+    }
+
+    .destination-golden {
+        position: absolute;
+        left: 15px;
+        right: auto;
+        top: 155px;
+        margin: 0;
+    }
+
+    .about-golden {
+        width: 85%;
+        height: auto;
+        min-height: 150px;
+        margin: 40px auto;
+        font-size: 17px;
+    }
+
+    .about-golden h2 {
+        position: relative;
+        top: auto;
+        right: auto;
+        left: auto;
+        font-size: 26px;
+        white-space: normal;
+    }
+
+    .goldenicon svg {
+        position: relative;
+        top: auto;
+        right: auto;
+    }
+
+    .info-golden {
+        position: relative;
+        left: auto;
+        bottom: auto;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        margin: 30px auto;
+    }
+
+    .info-sectiongolden {
+        width: 28%;
+        min-width: 150px;
+        height: 150px;
+        white-space: normal;
+    }
+
+    .info-golden h5 {
+        position: relative;
+        bottom: auto;
+        right: auto;
+        width: 100%;
+        text-align: center;
+        font-size: 22px;
+    }
+
+    .info-golden h4 {
+        left: auto;
+        font-size: 17px;
+    }
+
+    .info-golden h3 {
+        right: auto;
+        padding: 0;
+        top: auto;
+        font-size: 15px;
+    }
+
+    .container-golden,
+    .container-golden2 {
+        position: relative;
+        top: auto;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        margin: 40px auto;
+        padding: 0 15px;
+    }
+
+    .container-golden h2 {
+        width: 100%;
+        margin: 0;
+        justify-content: center;
+        font-size: 30px;
+    }
+
+    .golden-images,
+    .golden-images2 {
+        width: 45%;
+        max-width: 320px;
+    }
+
+    .golden-images h3,
+    .golden-images2 h3 {
+        left: auto;
+        text-align: center;
+        font-size: 20px;
+    }
+
+    .highlights-golden h2 {
+        margin: 50px auto 20px;
+        justify-content: center;
+        text-align: center;
+        font-size: 30px;
+    }
+
+    .highlights-golden h4 {
+        position: relative;
+        left: auto;
+        top: auto;
+        width: 85%;
+        height: auto;
+        min-height: 40px;
+        margin: 20px auto;
+        font-size: 17px;
+    }
+
+    .hotel-cardsgolden {
+        position: relative;
+        width: 100%;
+        height: auto;
+        right: auto;
+        margin: 50px auto;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 25px;
+    }
+
+    .hotel-cardsgolden h4 {
+        position: relative;
+        left: auto;
+        bottom: auto;
+        width: 100%;
+        text-align: center;
+        font-size: 30px;
+    }
+
+    .hotel-golden {
+        position: relative;
+        left: auto;
+        bottom: auto;
+        width: 45%;
+    }
+
+    .hotel-golden img {
+        width: 100%;
+        min-width: 0;
+        object-fit: cover;
+    }
+
+    .food-cardgolden {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .food-cardgolden > h3 {
+        width: 100%;
+        justify-content: center;
+        margin: 20px 0;
+    }
+
+    .food-detailsgolden {
+        position: relative;
+        right: auto;
+        margin: 20px;
+    }
+
+    .food-detailsgolden img {
+        left: auto;
+        max-width: 100%;
+        object-fit: cover;
+    }
+
+    .food-detailsgolden h4 {
+        left: auto;
+        bottom: auto;
+        white-space: normal;
+    }
+
+    .book-nowgolden {
+        position: relative;
+        top: auto;
+        width: 80%;
+        max-width: 300px;
+        height: auto;
+        margin: 30px auto;
+        text-align: center;
+    }
+
+    .Book-nowgolden {
+        display: inline-block;
+        margin: 15px auto;
+    }
+
+}
+
+
+/* MOBILE SCREENS */
+@media screen and (min-width: 381px) and (max-width: 600px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    .hero-golden {
+        height: 200px;
+        background-size: cover;
+        background-position: center;
+        justify-content: center;
+    }
+
+    .hero-golden h1 {
+        font-size: 35px;
+        margin: 0;
+        right: auto;
+    }
+
+    .hero-golden h3 {
+        font-size: 25px;
+        right: auto;
+        top: 45px;
+    }
+
+    .destination-golden {
+        position: absolute;
+        left: 10px;
+        right: auto;
+        top: 145px;
+        margin: 0;
+        font-size: 13px;
+    }
+
+    .about-golden {
+        width: 90%;
+        height: auto;
+        min-height: 150px;
+        margin: 40px auto;
+        font-size: 15px;
+    }
+
+    .about-golden h2 {
+        position: relative;
+        top: auto;
+        right: auto;
+        left: auto;
+        font-size: 24px;
+        white-space: normal;
+    }
+
+    .goldenicon svg {
+        position: relative;
+        top: auto;
+        right: auto;
+    }
+
+    .info-golden {
+        position: relative;
+        left: auto;
+        bottom: auto;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        margin: 30px auto;
+    }
+
+    .info-sectiongolden {
+        width: 43%;
+        height: 145px;
+        padding: 8px;
+        white-space: normal;
+    }
+
+    .info-golden h5 {
+        position: relative;
+        bottom: auto;
+        right: auto;
+        font-size: 19px;
+    }
+
+    .info-golden h4 {
+        left: auto;
+        font-size: 15px;
+    }
+
+    .info-golden h3 {
+        right: auto;
+        top: auto;
+        padding: 0;
+        font-size: 13px;
+    }
+
+    .container-golden,
+    .container-golden2 {
+        position: relative;
+        top: auto;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        margin: 30px auto;
+        padding: 0 10px;
+    }
+
+    .container-golden h2 {
+        width: 100%;
+        margin: 0;
+        justify-content: center;
+        font-size: 27px;
+    }
+
+    .golden-images,
+    .golden-images2 {
+        width: 90%;
+        max-width: 350px;
+        height: 250px;
+    }
+
+    .golden-images img,
+    .golden-images2 img {
+        width: 90%;
+        height: 190px;
+    }
+
+    .golden-images h3,
+    .golden-images2 h3 {
+        left: auto;
+        text-align: center;
+        font-size: 20px;
+    }
+
+    .highlights-golden h2 {
+        margin: 40px auto;
+        justify-content: center;
+        font-size: 27px;
+    }
+
+    .highlights-golden h4 {
+        position: relative;
+        left: auto;
+        top: auto;
+        width: 90%;
+        height: auto;
+        min-height: 40px;
+        margin: 15px auto;
+        font-size: 16px;
+    }
+
+    .hotel-cardsgolden {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        height: auto;
+        right: auto;
+        margin: 40px auto;
+        gap: 25px;
+        padding: 10px;
+    }
+
+    .hotel-cardsgolden h4 {
+        position: relative;
+        left: auto;
+        bottom: auto;
+        white-space: normal;
+        text-align: center;
+        font-size: 27px;
+    }
+
+    .hotel-golden {
+        position: relative;
+        left: auto;
+        bottom: auto;
+        width: 95%;
+        margin: auto;
+        padding: 15px;
+    }
+
+    .hotel-golden img {
+        width: 100%;
+        height: 180px;
+        min-width: 0;
+        object-fit: cover;
+    }
+
+    .hotel-golden h5 {
+        font-size: 17px;
+        white-space: normal;
+    }
+
+    .food-cardgolden {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .food-cardgolden > h3 {
+        width: 100%;
+        justify-content: center;
+        margin: 20px 0;
+        font-size: 25px;
+        white-space: normal;
+    }
+
+    .food-detailsgolden {
+        position: relative;
+        right: auto;
+        margin: 20px auto;
+        text-align: center;
+    }
+
+    .food-detailsgolden img {
+        position: relative;
+        left: auto;
+        width: 90%;
+        max-width: 250px;
+        height: 150px;
+        object-fit: cover;
+    }
+
+    .food-detailsgolden h4 {
+        position: relative;
+        left: auto;
+        bottom: auto;
+        margin: 10px 0;
+        justify-content: center;
+        font-size: 18px;
+        white-space: normal;
+    }
+
+    .book-nowgolden {
+        position: relative;
+        top: auto;
+        width: 85%;
+        max-width: 300px;
+        height: auto;
+        margin: 30px auto;
+        padding: 20px;
+    }
+
+    .Book-nowgolden {
+        display: block;
+        text-align: center;
+        margin: 15px auto;
+        font-size: 20px;
+    }
+
+}
+
+
+/* SMALL MOBILE SCREENS */
+@media screen and (max-width: 380px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    .hero-golden {
+        height: 180px;
+        background-size: cover;
+        justify-content: center;
+    }
+
+    .hero-golden h1 {
+        font-size: 27px;
+        margin: 0;
+        right: auto;
+    }
+
+    .hero-golden h3 {
+        font-size: 20px;
+        right: auto;
+        top: 40px;
+    }
+
+    .destination-golden {
+        position: absolute;
+        left: 8px;
+        right: auto;
+        top: 130px;
+        margin: 0;
+        font-size: 11px;
+    }
+
+    .about-golden {
+        width: 92%;
+        height: auto;
+        min-height: 140px;
+        margin: 30px auto;
+        font-size: 14px;
+    }
+
+    .about-golden h2 {
+        position: relative;
+        top: auto;
+        right: auto;
+        left: auto;
+        font-size: 21px;
+        white-space: normal;
+    }
+
+    .goldenicon svg {
+        position: relative;
+        top: auto;
+        right: auto;
+    }
+
+    .info-golden {
+        position: relative;
+        left: auto;
+        bottom: auto;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        margin: 20px auto;
+    }
+
+    .info-sectiongolden {
+        width: 90%;
+        height: 135px;
+        padding: 7px;
+        border-width: 3px;
+        white-space: normal;
+    }
+
+    .info-golden h5 {
+        position: relative;
+        bottom: auto;
+        right: auto;
+        font-size: 19px;
+    }
+
+    .info-golden h4 {
+        left: auto;
+        font-size: 15px;
+    }
+
+    .info-golden h3 {
+        right: auto;
+        top: auto;
+        padding: 0;
+        font-size: 13px;
+    }
+
+    .container-golden,
+    .container-golden2 {
+        position: relative;
+        top: auto;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        margin: 25px auto;
+        padding: 0 10px;
+    }
+
+    .container-golden h2 {
+        width: 100%;
+        margin: 0;
+        justify-content: center;
+        font-size: 23px;
+    }
+
+    .golden-images,
+    .golden-images2 {
+        width: 95%;
+        height: 230px;
+    }
+
+    .golden-images img,
+    .golden-images2 img {
+        width: 90%;
+        height: 175px;
+    }
+
+    .golden-images h3,
+    .golden-images2 h3 {
+        left: auto;
+        text-align: center;
+        font-size: 18px;
+    }
+
+    .highlights-golden h2 {
+        margin: 30px auto;
+        justify-content: center;
+        font-size: 23px;
+    }
+
+    .highlights-golden h4 {
+        position: relative;
+        left: auto;
+        top: auto;
+        width: 92%;
+        height: auto;
+        min-height: 40px;
+        margin: 12px auto;
+        font-size: 14px;
+        white-space: normal;
+    }
+
+    .hotel-cardsgolden {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        height: auto;
+        right: auto;
+        margin: 30px auto;
+        gap: 20px;
+        padding: 10px;
+    }
+
+    .hotel-cardsgolden h4 {
+        position: relative;
+        left: auto;
+        bottom: auto;
+        white-space: normal;
+        text-align: center;
+        font-size: 23px;
+    }
+
+    .hotel-golden {
+        position: relative;
+        left: auto;
+        bottom: auto;
+        width: 95%;
+        margin: auto;
+        padding: 12px;
+    }
+
+    .hotel-golden img {
+        width: 100%;
+        height: 160px;
+        min-width: 0;
+        object-fit: cover;
+    }
+
+    .hotel-golden h5 {
+        font-size: 16px;
+        white-space: normal;
+    }
+
+    .hotel-golden h6 {
+        font-size: 15px;
+    }
+
+    .hotel-golden h3 {
+        font-size: 16px;
+    }
+
+    .food-cardgolden {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .food-cardgolden > h3 {
+        width: 100%;
+        justify-content: center;
+        margin: 15px 0;
+        font-size: 22px;
+        white-space: normal;
+    }
+
+    .food-detailsgolden {
+        position: relative;
+        right: auto;
+        margin: 15px auto;
+        text-align: center;
+    }
+
+    .food-detailsgolden img {
+        position: relative;
+        left: auto;
+        width: 90%;
+        max-width: 230px;
+        height: 140px;
+        object-fit: cover;
+    }
+
+    .food-detailsgolden h4 {
+        position: relative;
+        left: auto;
+        bottom: auto;
+        margin: 10px 0;
+        justify-content: center;
+        font-size: 16px;
+        white-space: normal;
+    }
+
+    .book-nowgolden {
+        position: relative;
+        top: auto;
+        width: 90%;
+        max-width: 280px;
+        height: auto;
+        margin: 25px auto;
+        padding: 15px;
+        text-align: center;
+    }
+
+    .Book-nowgolden {
+        display: block;
+        text-align: center;
+        margin: 12px auto;
+        font-size: 18px;
+        padding: 12px 20px;
+    }
+
+}
