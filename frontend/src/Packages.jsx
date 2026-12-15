@@ -1,8 +1,6 @@
-
-import React, { useState, useEffect } from 'react';
+import React from 'react';
 import { Link } from "react-router-dom";
 import "./Packages.css";
-import API from './api/axios';
 
 import tajmahal from "./Images/Taj Mahal.jpg";
 import jaipur from "./Images/jaipur.webp";
@@ -15,48 +13,56 @@ import ooty from "./Images/ooty.jpg";
 
 function Packages() {
 
-    const [packages, setPackages] = useState([]);
-    const [loading, setLoading] = useState(true);
-    const [error, setError] = useState("");
-
-    const packagesImages = {
-        "Taj Mahal": tajmahal,
-        "Jaipur": jaipur,
-        "Golden Temple": golden,
-        "Goa": goa,
-        "Allapuzha": allapuzha,
-        "Alappuzha": allapuzha,
-        "Mysore": mysore,
-        "Manali": manali,
-        "Ooty": ooty
-    };
-
-    useEffect(() => {
-        const getPackages = async () => {
-            try {
-                const response = await API.get('packages/');
-
-                setPackages(response.data);
-            }
-            catch (error) {
-                console.error("Error loading packages:", error);
-                setError("Unable to load packages. Please try again.");
-            }
-            finally {
-                setLoading(false);
-            }
-        };
-
-        getPackages();
-    }, []);
-
-    if (loading) {
-        return <h3>Loading Packages...</h3>;
-    }
-
-    if (error) {
-        return <h3>{error}</h3>;
-    }
+    const packages = [
+        {
+            id: 1,
+            destination: "Taj Mahal",
+            price: 1900,
+            image: tajmahal
+        },
+        {
+            id: 2,
+            destination: "Jaipur",
+            price: 2500,
+            image: jaipur
+        },
+        {
+            id: 3,
+            destination: "Golden Temple",
+            price: 2200,
+            image: golden
+        },
+        {
+            id: 4,
+            destination: "Goa",
+            price: 3000,
+            image: goa
+        },
+        {
+            id: 5,
+            destination: "Alappuzha",
+            price: 2800,
+            image: allapuzha
+        },
+        {
+            id: 6,
+            destination: "Manali",
+            price: 3500,
+            image: manali
+        },
+        {
+            id: 7,
+            destination: "Mysore",
+            price: 2000,
+            image: mysore
+        },
+        {
+            id: 8,
+            destination: "Ooty",
+            price: 1800,
+            image: ooty
+        }
+    ];
 
     return (
         <div>
@@ -66,52 +72,43 @@ function Packages() {
 
             <div className="packages-content">
 
-                {packages.length === 0 ? (
-                    <h3>No packages available.</h3>
-                ) : (
+                {packages.map((item) => (
 
-                    packages.map((item) => {
-                        const place = item.destination;
+                    <div className="package-card" key={item.id}>
 
-                        return (
-                            <div className="package-card" key={item.id}>
-                                <img
-                                    src={packagesImages[place] || tajmahal}
-                                    alt={place}
-                                />
+                        <img
+                            src={item.image}
+                            alt={item.destination}
+                        />
 
-                                <div className="package-details">
+                        <div className="package-details">
 
-                                    <h4>{place}</h4>
+                            <h4>{item.destination}</h4>
 
-                                    <h5>
-                                        ₹{item.price}/person
-                                    </h5>
+                            <h5>
+                                ₹{item.price}/person
+                            </h5>
 
-                                   
+                            <Link
+                                to="/Booking"
+                                state={{
+                                    destination: item.destination,
+                                    price: item.price
+                                }}
+                            >
+                                <button className="book">
+                                    Book Now
+                                </button>
+                            </Link>
 
-                                    <Link
-                                        to="/Booking"
-                                        state={{
-                                            destination: place,
-                                            price: item.price,
-                                           
-                                        }}
-                                    >
-                                        <button className="book">
-                                            Book Now
-                                        </button>
-                                    </Link>
+                        </div>
 
-                                </div>
-                            </div>
-                        );
-                    })
-                )}
+                    </div>
+
+                ))}
 
             </div>
         </div>
     );
 }
-
 export default Packages;
