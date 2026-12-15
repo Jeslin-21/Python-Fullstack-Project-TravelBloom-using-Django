@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-&4&ag2(sc3bo&x%7n_4@0%+2-63vzb_(v^3ycu^&h4=d#yz2k9
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['python-fullstack-project-travelbloom.onrender.com']
 
 
 # Application definition
